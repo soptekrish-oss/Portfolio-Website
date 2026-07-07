@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Krish Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Krish's Portfolio</h1>
+
+<h2>About Me</h2>
+
+<p>
+Hi! I'm Krish, a BCA student learning Python, Flask, Web Development and Video Editing.
+</p>
+
+<h2>Skills</h2>
+
+<ul>
+    <li>Python</li>
+    <li>Flask</li>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>GitHub</li>
+</ul>
+
+<h2>Contact Me</h2>
+
+<form action="/contact" method="POST">
+
+<input
+type="text"
+name="name"
+placeholder="Your Name"
+required>
+
+<input
+type="email"
+name="email"
+placeholder="Your Email"
+required>
+
+<textarea
+name="message"
+placeholder="Your Message"
+required></textarea>
+
+<button type="submit">Send</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
